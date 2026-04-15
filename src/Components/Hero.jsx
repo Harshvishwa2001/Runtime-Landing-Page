@@ -45,10 +45,10 @@ export default function Hero() {
                         </p>
 
                         <div className="flex flex-wrap gap-4 mt-4">
-                            <button className="bg-[#082236] text-white px-8 py-4 rounded-full font-bold transition-all hover:bg-[#2290ab] hover:shadow-lg hover:shadow-cyan-100 active:scale-95">
+                            <button className="bg-[#082236] text-white px-8 py-4 rounded-full font-bold transition-all hover:bg-[#2290ab] hover:shadow-lg hover:shadow-cyan-100 active:scale-95 cursor-pointer">
                                 Discuss Your Project
                             </button>
-                            <button className="border-2 border-[#082236] text-[#082236] px-8 py-4 rounded-full font-bold transition-all hover:bg-slate-50">
+                            <button className="border-2 border-[#082236] text-[#082236] px-8 py-4 rounded-full font-bold transition-all hover:bg-slate-50 cursor-pointer">
                                 Our Services
                             </button>
                         </div>

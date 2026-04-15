@@ -88,7 +88,7 @@
 
                     {/* Call to Action - The "Building Digital Solutions" button style */}
                     <div className="mt-24 text-center">
-                        <button className="group relative px-10 py-5 bg-white text-black rounded-full font-bold uppercase tracking-widest overflow-hidden transition-all duration-300 hover:pr-14">
+                        <button className="group relative px-10 py-5 bg-white text-black rounded-full font-bold uppercase tracking-widest overflow-hidden transition-all duration-300 hover:pr-14 cursor-pointer">
                             <span className="relative z-10">Start Your Journey</span>
                             <div className="absolute inset-0 bg-[#2290ab] translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
                             <svg 

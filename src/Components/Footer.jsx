@@ -89,7 +89,7 @@ export default function Footer() {
                                 placeholder="your@email.com"
                                 className="bg-slate-900/50 border border-slate-700 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#2290ab]/50 transition-all text-white"
                             />
-                            <button className="bg-[#2290ab] hover:bg-[#1b6f84] hover:shadow-[0_0_15px_rgba(37,99,235,0.3)] text-white font-bold py-2.5 rounded-xl text-sm transition-all active:scale-95">
+                            <button className="bg-[#2290ab] hover:bg-[#1b6f84] hover:shadow-[0_0_15px_rgba(37,99,235,0.3)] text-white font-bold py-2.5 rounded-xl text-sm transition-all active:scale-95 cursor-pointer ">
                                 Subscribe Now
                             </button>
                         </form>

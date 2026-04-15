@@ -4,9 +4,11 @@ import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { FaChevronDown } from 'react-icons/fa';
+import { useRouter } from 'next/navigation';
 
 export default function Header() {
     const [isScrolled, setIsScrolled] = useState(false);
+    const router = useRouter();
     const services = [
         "Digital Marketing",
         "Social Media Marketing",
@@ -37,7 +39,7 @@ export default function Header() {
                 <div className="flex justify-between items-center">
 
                     {/* LOGO SECTION */}
-                    <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-4 cursor-pointer" onClick={()=> router.push('/')}>
                         <Image
                             src="/Image/runtime-logo.png"
                             alt="Runtime Logo"
@@ -59,7 +61,7 @@ export default function Header() {
                     <nav className="hidden md:flex items-center gap-8">
                         {/* SERVICES DROPDOWN */}
                         <div className="relative group py-1">
-                            <button className={`flex items-center gap-1 text-sm font-medium text-slate-400 group-hover:text-[#2290ab] transition-colors ${isScrolled ? 'text-white' : 'text-slate-900'}`}>
+                            <button className={`flex items-center gap-1 text-sm font-medium text-slate-400 group-hover:text-[#2290ab] transition-colors ${isScrolled ? 'text-white' : 'text-slate-900'} cursor-pointer`}>
                                 Our Services
                                 <FaChevronDown className="text-[10px] group-hover:rotate-180 transition-transform duration-300" />
                             </button>
@@ -97,7 +99,7 @@ export default function Header() {
 
                     {/* ACTION BUTTON */}
                     <div>
-                        <button className="bg-[#2290ab] text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-[#1e7b92] transition-all">
+                        <button className="bg-[#2290ab] text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-[#1e7b92] transition-all cursor-pointer">
                             Get Started
                         </button>
                     </div>
