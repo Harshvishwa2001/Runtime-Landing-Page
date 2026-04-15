@@ -24,3 +24,87 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+:root {
+  /* Brand Color */
+  --brand-navy: #082236;
+
+  /* Header Text Sizes */
+  --text-h1: 44px;
+  --text-h2: 32px;
+
+  /* Paragraph Text Sizes */
+  --text-p1: 16px;
+  --text-p2: 14px;
+
+  /* Placeholder/Small Heading Text Sizes */
+  --text-sub1: 18px;
+  --text-sub2: 14px;
+}
+
+@layer base {
+  body {
+    @apply text-[#082236] bg-white;
+    font-family: var(--font-raleway), sans-serif;
+  }
+
+  /* Main Headers */
+  h1 {
+    font-size: var(--text-h1);
+    @apply font-bold leading-tight;
+  }
+
+  h2 {
+    font-size: var(--text-h2);
+    @apply font-semibold leading-snug;
+  }
+
+  /* Paragraphs */
+  p,
+  .p1 {
+    font-size: var(--text-p1);
+    @apply leading-relaxed;
+  }
+
+  .p2 {
+    font-size: var(--text-p2);
+    @apply leading-normal;
+  }
+
+  /* Placeholder / Sub-headings */
+  .sub-h1 {
+    font-size: var(--text-sub1);
+    @apply font-medium;
+  }
+
+  .sub-h2 {
+    font-size: var(--text-sub2);
+    @apply font-medium;
+  }
+
+  /* Input Placeholders Styling */
+  input::placeholder,
+  textarea::placeholder {
+    font-size: var(--text-p1);
+    /* Defaulting to P1 size */
+    @apply text-slate-400;
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-delay {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float 6s ease-in-out infinite;
+}
